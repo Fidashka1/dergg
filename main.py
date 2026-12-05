@@ -105,58 +105,59 @@ print("Hello students")
 
 
 
-#
-#
-# import random
-#
-# class Human:
-#     def __init__(self, name):
-#         self.name = name
-#         self.money = 100
-#         self.food = 50
-#         self.gladness = 50
-#
-#     def live(self, day):
-#         print(f"\nDay {day}: {self.name}")
-#
-#         action = random.randint(1, 4)
-#
-#         if action == 1:
-#             self.food += 10
-#             print("Eating")
-#         elif action == 2:
-#             self.money += 50
-#             self.gladness -= 5
-#             print("Working")
-#         elif action == 3:
-#             self.gladness += 10
-#             print("Relaxing")
-#         else:
-#             self.gladness -= 5
-#             print("Cleaning")
-#
-#         print("Money:", self.money)
-#         print("Food:", self.food)
-#         print("Gladness:", self.gladness)
-#
-#
-# class House:
-#     def __init__(self):
-#         self.food = 50
-#         self.mess = 0
-#
-#
-# class Auto:
-#     def __init__(self):
-#         self.fuel = 100
-#
-#
-# class Job:
-#     def __init__(self):
-#         self.salary = 50
-#
-#
-# nick = Human("Nick")
-#
-# for day in range(1, 8):
-#     nick.live(day)
+
+
+import random
+class Human:
+    def __init__(self, name):
+        self.name = name
+        self.money = 100
+        self.food = 50
+        self.gladness = 50
+
+    def live(self, day):
+        print(f"\nDay {day}: {self.name}")
+
+        action = random.randint(1, 4)
+
+        if action == 1:
+            self.food += 10
+            print("Eating")
+        elif action == 2:
+            self.money += 50
+            self.gladness -= 5
+            print("Working")
+        elif action == 3:
+            self.gladness += 10
+            print("Relaxing")
+        else:
+            self.gladness -= 5
+            print("Cleaning")
+
+        print("Money:", self.money)
+        print("Food:", self.food)
+        print("Gladness:", self.gladness)
+
+
+class House:
+    def __init__(self):
+        self.food = 50
+        self.mess = 0
+
+
+class Auto:
+    def __init__(self):
+        self.fuel = 100
+
+
+class Job:
+    def __init__(self):
+        self.salary = 50
+
+
+
+nick = Human("Nick")
+
+for day in range(1, 8):
+    nick.live(day)
+
